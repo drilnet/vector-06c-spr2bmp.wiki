@@ -82,4 +82,6 @@
 
 ![](https://github.com/drilnet/vector-06c-spr2bmp/blob/master/SRC%20C%20-%20FreeBSD%2C%20Linux/Test/TEST1.bmp)
 
-Удачного творчества!
+**Удачного творчества!**
+
+Украина. (C) Демидов С.В.
