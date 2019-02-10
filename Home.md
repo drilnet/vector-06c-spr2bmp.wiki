@@ -139,7 +139,7 @@
             JMP    GOTO1
             END
 
-Рекомендуется посмотреть ещё это: [Как устроен GRF файл](https://github.com/drilnet/vector-06c-grf2bmp/wiki)
+Рекомендуется посмотреть ещё вот это: [Как устроен GRF файл](https://github.com/drilnet/vector-06c-grf2bmp/wiki)
 
 **Удачного творчества!**
 
