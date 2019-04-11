@@ -141,7 +141,7 @@
 
 Рекомендуется посмотреть ещё вот это: [Как устроен GRF файл](https://github.com/drilnet/vector-06c-grf2bmp/wiki).
 <br>
-И это: [RLE кодирование своими руками (RLE8)](https://github.com/drilnet/rle).
+И это: [RLE кодирование своими руками (vRLE8)](https://github.com/drilnet/rle).
 
 Дополнительно посмотрите ещё это:
 <br>
