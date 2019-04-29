@@ -87,7 +87,7 @@
 
 ![](https://github.com/drilnet/vector-06c-spr2bmp/blob/master/SRC%20C%20-%20FreeBSD%2C%20Linux/Test/TEST1.bmp)
 
-Распаковщик (**ассемблер**, красивый компактный язык программирования):
+Распаковщик (**ассемблер**):
 
     ;
     ; Распаковщик графики формата SPR (для процессора КР580ВМ80А, Intel 8080).
@@ -138,6 +138,13 @@
             DCX    H                                   ; ---
             JMP    GOTO1
             END
+
+**Примечание.**
+<br>
+**Ассемблер** - красивый компактный язык программирования.
+<br>
+[Ассемблер в русской Wiki](https://ru.wikipedia.org/wiki/Ассемблер).
+[Ассемблер в украинской Wiki](https://uk.wikipedia.org/wiki/Ассемблер).
 
 Рекомендуется посмотреть ещё вот это: [Как устроен GRF файл](https://github.com/drilnet/vector-06c-grf2bmp/wiki).
 <br>
