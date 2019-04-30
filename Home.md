@@ -139,12 +139,13 @@
             JMP    GOTO1
             END
 
+[Ассемблер в русской Wiki](https://ru.wikipedia.org/wiki/Ассемблер).
+[Ассемблер в украинской Wiki](https://uk.wikipedia.org/wiki/Ассемблер).
+
 **Примечание.**
 <br>
 **Ассемблер** - красивый компактный язык программирования.
 <br>
-[Ассемблер в русской Wiki](https://ru.wikipedia.org/wiki/Ассемблер).
-[Ассемблер в украинской Wiki](https://uk.wikipedia.org/wiki/Ассемблер).
 
 Рекомендуется посмотреть ещё вот это: [Как устроен GRF файл](https://github.com/drilnet/vector-06c-grf2bmp/wiki).
 <br>
