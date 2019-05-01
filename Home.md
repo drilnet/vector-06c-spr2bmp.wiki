@@ -4,7 +4,7 @@
 
 ![](https://github.com/drilnet/vector-06c-spr2bmp/blob/master/UA.png)
 
-Как устроен **SPR** файл (в качестве примера взят файл [TEST1.SPR](https://github.com/drilnet/vector-06c-spr2bmp/blob/master/SRC%20C%20-%20FreeBSD%2C%20Linux/Test/TEST1.SPR)):
+Как устроен **SPR**-файл (в качестве примера взят файл [TEST1.SPR](https://github.com/drilnet/vector-06c-spr2bmp/blob/master/SRC%20C%20-%20FreeBSD%2C%20Linux/Test/TEST1.SPR)):
 
 **Примечание**.
 <br>
