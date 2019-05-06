@@ -83,7 +83,7 @@
     32768 байт) Вектор'а-О6Ц. Бит 7 указывает есть ли повторяющиеся байты, бит 7
     установлен в 1 - есть, бит 7 установлен в 0 - нет. 
 
-А вот собственно сам **TEST1.SPR**:
+Cобственно сам **TEST1.SPR**:
 
 ![](https://github.com/drilnet/vector-06c-spr2bmp/blob/master/SRC%20C%20-%20FreeBSD%2C%20Linux/Test/TEST1.bmp)
 
