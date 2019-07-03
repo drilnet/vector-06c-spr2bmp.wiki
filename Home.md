@@ -154,9 +154,9 @@ Cобственно сам **TEST1.SPR**:
             JMP    GOTO1
             END
 
-[Информация об Ассемблере в русской Wiki](https://ru.wikipedia.org/wiki/Ассемблер)
+[Информация об Ассемблере в русской Вики](https://ru.wikipedia.org/wiki/Ассемблер)
 <br>
-[Информация об Ассемблере в украинской Wiki](https://uk.wikipedia.org/wiki/Ассемблер)
+[Информация об Ассемблере в украинской Вики](https://uk.wikipedia.org/wiki/Ассемблер)
 
 **Примечание.**
 <br>
