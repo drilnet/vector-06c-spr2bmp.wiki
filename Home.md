@@ -99,7 +99,7 @@ Cобственно сам **TEST1.SPR**:
 
 ![](https://github.com/drilnet/vector-06c-spr2bmp/blob/master/SRC%20C%20-%20FreeBSD%2C%20Linux/Test/TEST1.bmp)
 
-Распаковщик (**ассемблер**):
+Распаковщик (**ассемблер 8080**):
 
     ;
     ; Распаковщик графики формата SPR (для процессора КР580ВМ80А, Intel 8080).
